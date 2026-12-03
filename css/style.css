@@ -1,0 +1,367 @@
+/* =================================
+   HOMIQ - STUDENT ACCOMMODATION 
+   WEBSITE CSS STYLESHEET
+================================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F1E8;
+    color: #222222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: underline;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #111111;
+    color: #FFFFFF;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 3px;
+    color: #D4AF37;
+}
+
+header p {
+    font-size: 13px;
+    color: #DDDDDD;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+
+/* HOME SECTION */
+
+#home {
+    background-color: #1F1F1F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+#home h2 {
+    font-size: 42px;
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #DDDDDD;
+}
+
+#home form {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#home label {
+    display: none;
+}
+
+#home input {
+    padding: 15px;
+    border: 1px solid #D4AF37;
+    border-radius: 6px;
+    width: 260px;
+    font-size: 14px;
+}
+
+#home button {
+    padding: 15px 25px;
+    background-color: #D4AF37;
+    color: #111111;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+#home button:hover {
+    background-color: #B8962E;
+}
+
+
+/* ACCOMMODATION SECTION */
+
+#accommodation {
+    padding: 70px 7%;
+}
+
+#accommodation h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+#accommodation > p {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 40px;
+}
+
+#accommodation article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    margin: 1%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #E2D6B5;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+#accommodation article:hover {
+    transform: translateY(-6px);
+}
+
+#accommodation article img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+#accommodation article h3 {
+    font-size: 19px;
+    color: #111111;
+    padding: 15px 15px 8px;
+}
+
+#accommodation article p {
+    font-size: 14px;
+    color: #666666;
+    padding: 3px 15px;
+}
+
+#accommodation article button {
+    margin: 15px 5px 0 10px;
+    padding: 10px 12px;
+    background-color: #111111;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+#accommodation article button:hover {
+    background-color: #D4AF37;
+    color: #111111;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: #111111;
+    color: #FFFFFF;
+}
+
+#about h2 {
+    font-size: 32px;
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    color: #DDDDDD;
+    font-size: 16px;
+}
+
+
+/* FAVOURITES SECTION */
+
+#favourites {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#favourites h2 {
+    font-size: 30px;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+#favourites p {
+    color: #666666;
+}
+
+
+/* CONTACT SECTION */
+
+#contact {
+    background-color: #EAE3D4;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 32px;
+    color: #111111;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin-bottom: 8px;
+}
+
+#contact form {
+    max-width: 550px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D4AF37;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    padding: 14px;
+    background-color: #111111;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    border-radius: 6px;
+}
+
+#contact button:hover {
+    background-color: #D4AF37;
+    color: #111111;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #111111;
+    color: #D4AF37;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #accommodation article {
+        width: 47%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home {
+        padding: 60px 15px;
+    }
+
+    #home h2 {
+        font-size: 29px;
+    }
+
+    #home form {
+        flex-direction: column;
+    }
+
+    #home input,
+    #home button {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #accommodation article {
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    #accommodation {
+        padding: 50px 6%;
+    }
+
+}
